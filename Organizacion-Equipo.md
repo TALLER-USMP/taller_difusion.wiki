@@ -40,11 +40,12 @@
 | **Equipo TO BE** | Diseño procesos objetivo | ✅ Procesos aprobados |
 
 ## Distribución por Fases
-
 - **Semanas 1-2**: Todos los roles activos en capacitación
 - **Semanas 3-4**: Arquitecto + Equipos AS IS/TO BE liderando
 - **Semanas 5-6**: UX/UI + Líderes técnicos organizando desarrollo
-- **Semanas 7+**: Desarrolladores Fullstack + QA en desarrollo activo
+- **Semanas 7-8**: Pausa académica - período de exámenes
+- **Semana 9**: DevSecOps + Scrum Master implementando herramientas
+- **Semanas 10+**: Desarrolladores Fullstack + QA en desarrollo activo
 
 ## Comunicación y Coordinación
 
