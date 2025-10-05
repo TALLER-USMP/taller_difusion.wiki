@@ -84,4 +84,4 @@ La aplicación web incluye diagramas interactivos detallados construidos con Rea
 
 ---
 
-[← Volver al Home]
+[← Volver al Home](Home)
