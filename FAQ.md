@@ -7,18 +7,18 @@ El sistema automatiza la gestión académica eliminando la redundancia, errores 
 Basado en el análisis AS IS completado en las semanas 3-4, identificamos que los procesos manuales actuales generan trabajo duplicado y alto riesgo de inconsistencias.
 
 ## ¿En qué fase está el proyecto actualmente?
-
-**Semana 6 de 16** - Iniciando la Fase 4: Desarrollo Activo.
+**Semana 9 de 16** - En plena Fase 5: Desarrollo Activo.
 
 **Fases completadas:**
 - ✅ Fase 1: Capacitación y Planificación (Semanas 1-2)
 - ✅ Fase 2: Arquitectura y Análisis (Semanas 3-4)
 - ✅ Fase 3: Diseño UX/UI y Preparación (Semanas 5-6)
+- ✅ Fase 4: Pausa Académica y Retorno (Semanas 7-9)
 
 **En progreso:**
-- 🚧 Fase 4: Desarrollo Activo (Semana 7+)
+- 🚧 Fase 5: Desarrollo Activo (Semana 10+)
 
-Los equipos fullstack están organizados y listos para el primer sprint de desarrollo.
+Durante las semanas 7-8 hubo pausa por exámenes académicos. En la Semana 9 se retomaron actividades con implementación exitosa de Slack, procesos DevSecOps y estándares QA.
 
 ## ¿Qué documentos se generan automáticamente?
 
@@ -63,11 +63,10 @@ Este concepto fue validado durante el análisis TO BE y elimina la redundancia i
 ## ¿Cuándo estará listo el sistema?
 
 **Cronograma de 16 semanas** (Agosto - Noviembre 2025):
-
-- **Semanas 7-12**: Desarrollo e implementación de módulos
+- **Semanas 10-12**: Desarrollo e implementación de módulos
 - **Semanas 13-14**: Testing completo con SonarQube e integración
 - **Semanas 15-16**: Entrega final y documentación
-- **Metodología**: Entregas incrementales cada 2 semanas (sprints)
+- **Nota**: Semanas 7-8 fueron pausa académica por exámenes
 
 ## ¿Qué módulos incluye el sistema?
 
