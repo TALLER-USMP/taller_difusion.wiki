@@ -3,7 +3,7 @@
 ## Estructura del Proyecto
 **Total**: 12+ miembros organizados en 6 áreas especializadas
 
-> **Ubicación en la aplicación**: Para ver la estructura completa con diagramas interactivos, visita `/arquitectura` en la aplicación web → pestaña "Arquitectura de Roles"
+> **Ubicación en la aplicación**: Para ver la estructura completa con diagramas interactivos, visita `/arquitectura` en la aplicación web → pestaña "Mapa de Roles"
 
 ## Roles por Área Especializada
 
