@@ -81,18 +81,21 @@
 - **Herramientas implementadas**: Slack, SonarQube, GitHub, Figma
 - **Blockers críticos**: Ninguno - mejoras en coordinación identificadas y en implementación
 - **Ritmo de entrega**: Entregas incrementales cada 2 semanas
-## Próximas Fases (Semanas 7-16)
 
-### Fase 5: Desarrollo e Implementación (Semanas 7-12)
-- Desarrollo de módulos del sistema
+## Próximas Fases (Semanas 10-16)
+### Fase 5: Desarrollo e Implementación (Semanas 10-12)
+- Desarrollo de módulos del sistema con procesos de calidad
 - Testing continuo con SonarQube
 - Integración de componentes
 
-### Fase 6: Testing y Entrega (Semanas 13-16)
-- Testing completo e integración
-- Documentación final
-- Entrega del sistema
+### Fase 6: Testing e Integración (Semanas 13-14)
+- Testing completo y corrección de bugs
+- Integración final de todos los módulos
 
-**Nota**: El proyecto mantiene un ritmo constante con metodología Scrum bien establecida.
+### Fase 7: Entrega y Documentación (Semanas 15-16)
+- Documentación final completa
+- Presentaciones y cierre del proyecto
+
+**Nota**: La pausa académica (semanas 7-8) permitió al equipo renovar energías. El retorno en Semana 9 fue negativo por la falta de comunicación pero se hallo uno solución con la implementación de herramientas de comunicación y procesos de calidad robustos.
 
 [← Volver al Home](Home)
