@@ -1,4 +1,4 @@
-# Avances del Proyecto (Semanas 1-6)
+# Avances del Proyecto (Semanas 1-9)
 
 ## Progreso Detallado por Fases
 
