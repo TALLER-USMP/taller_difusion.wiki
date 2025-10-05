@@ -31,7 +31,7 @@
 |-----|------------------|--------|
 | **Ingeniero de Nube** | Costeo Azure, configuración cloud | ✅ Costeo completado |
 | **Especialista QA** | SonarQube, testing, calidad | ✅ Herramientas seleccionadas |
-| **DevSecOps** | CI/CD, seguridad, pipelines | 🔄 Configuración en progreso |
+| **DevSecOps** | CI/CD, seguridad, pipelines, Slack | ✅ Procesos establecidos |
 
 ### 📊 Análisis de Procesos
 | Rol | Responsabilidades | Estado |
