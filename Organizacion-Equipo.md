@@ -53,5 +53,7 @@
 - **Sprint Reviews** con participación de todos los especialistas
 - **Planning Poker** liderado por Líderes Frontend/Backend
 - **Validaciones** coordinadas por Product Owner
+- **Slack** como herramienta principal de comunicación (implementado Semana 9)
+- **Integraciones GitHub-Slack** para notificaciones automáticas
 
 [← Volver al Home](Home)
