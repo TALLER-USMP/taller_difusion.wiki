@@ -6,7 +6,7 @@ El proyecto utiliza la metodología Scrum para gestionar el desarrollo del Siste
 
 ## Scrum Framework Implementado
 
-Durante las primeras 6 semanas hemos establecido exitosamente todas las ceremonias y roles Scrum. La metodología nos ha permitido coordinar efectivamente 12+ miembros en 6 áreas especializadas.
+Durante las primeras 9 semanas hemos establecido exitosamente todas las ceremonias y roles Scrum, incluyendo la implementación de herramientas de comunicación (Slack) y procesos de calidad (DevSecOps/QA).
 
 ## Roles Activos del Equipo
 
@@ -36,6 +36,17 @@ Durante las primeras 6 semanas hemos establecido exitosamente todas las ceremoni
 ### Semanas 5-6: Transición
 - Aprobación formal de procesos
 - Transición exitosa a desarrollo activo
+
+### Semanas 7-8: Pausa Académica
+- Período de exámenes sin actividades del proyecto (decisión de la profesora)
+- Equipo enfocado en evaluaciones académicas
+- Preparación para retorno con energía renovada
+
+### Semana 9: Retorno y Consolidación
+- Implementación exitosa de Slack como herramienta de comunicación
+- Establecimiento de procesos DevSecOps y QA obligatorios
+- Configuración de integraciones GitHub-Slack
+- Identificación de mejoras en coordinación entre equipos
 
 **Nota**: La metodología Scrum ha demostrado ser efectiva para coordinar el equipo multidisciplinario del proyecto.
 
