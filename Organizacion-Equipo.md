@@ -1,7 +1,7 @@
 # Organización del Equipo
 
 ## Estructura del Proyecto
-**Total**: 12+ miembros organizados en 6 áreas especializadas
+**Total**: 34+ miembros organizados en 4 áreas especializadas
 
 > **Ubicación en la aplicación**: Para ver la estructura completa con diagramas interactivos, visita `/arquitectura` en la aplicación web → pestaña "Mapa de Roles"
 
@@ -24,7 +24,7 @@
 |-----|------------------|--------|
 | **Líder Frontend** | Organización equipos React, Planning Poker | ✅ Equipos organizados |
 | **Líder Backend** | Organización equipos Node.js, arquitectura API | ✅ Equipos organizados |
-| **Desarrolladores Fullstack** | Implementación módulos del sistema | 🚧 Desarrollo iniciando |
+| **Desarrolladores Fullstack** | Implementación módulos del sistema | ✅ Completado |
 
 ### ☁️ Infraestructura y Calidad
 | Rol | Responsabilidades | Estado |
